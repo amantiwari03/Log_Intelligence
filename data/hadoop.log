@@ -1,0 +1,10 @@
+2015-10-17 15:37:56,547 INFO [main] org.apache.hadoop.mapreduce.v2.app.MRAppMaster: Created MRAppMaster for application
+2015-10-17 15:37:57,036 INFO [main] org.apache.hadoop.mapreduce.v2.app.MRAppMaster: Using mapred newApiCommitter
+2015-10-17 15:37:57,784 INFO [main] org.apache.hadoop.yarn.event.AsyncDispatcher: Registering class org.apache.hadoop.mapreduce
+2015-10-17 15:38:00,533 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerRequestor: getResources
+2015-10-17 15:38:01,588 INFO [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: Assigned container
+2015-10-17 15:40:45,929 WARN [ResponseProcessor] org.apache.hadoop.hdfs.DFSClient: DFSOutputStream ResponseProcessor exception
+2015-10-17 15:41:12,339 WARN [CommitterEvent Processor] org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter: Could not delete
+2015-10-17 15:42:46,421 INFO [AsyncDispatcher] org.apache.hadoop.mapreduce.v2.app.job.impl.JobImpl: job Transitioned to SUCCEEDED
+2015-10-17 15:42:46,470 INFO [Thread-101] org.apache.hadoop.mapreduce.v2.app.MRAppMaster: Calling stop for all the services
+2015-10-17 15:42:47,697 INFO [Thread-101] org.apache.hadoop.mapreduce.v2.app.MRAppMaster: Deleting staging directory

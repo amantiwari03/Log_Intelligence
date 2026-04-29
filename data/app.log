@@ -1,0 +1,15 @@
+2024-01-15 14:23:01 ERROR [auth-service] Failed login attempt for user admin from 192.168.1.1
+2024-01-15 14:23:05 INFO  [auth-service] User john logged in successfully
+2024-01-15 14:23:09 WARN  [db-service] Connection pool at 85% capacity
+2024-01-15 14:23:15 ERROR [payment-service] Transaction timeout for order #9921
+2024-01-15 14:23:20 INFO  [api-gateway] GET /products 200 45ms
+2024-01-15 14:23:25 ERROR [auth-service] Failed login attempt for user root from 10.0.0.5
+2024-01-15 14:23:30 WARN  [auth-service] Too many failed attempts from 192.168.1.1
+2024-01-15 14:23:35 INFO  [db-service] Query executed in 120ms
+2024-01-15 14:23:40 ERROR [payment-service] Insufficient funds for order #9922
+2024-01-15 14:23:45 INFO  [api-gateway] POST /checkout 201 120ms
+2024-01-15 03:17:42 ERROR [auth-service] CRITICAL: Database connection lost - all services down
+2024-01-15 03:17:43 ERROR [auth-service] CRITICAL: Database connection lost - all services down
+2024-01-15 03:17:44 ERROR [auth-service] CRITICAL: Database connection lost - all services down
+2024-01-15 03:17:45 ERROR [auth-service] CRITICAL: Database connection lost - all services down
+2024-01-15 03:17:46 ERROR [payment-service] CRITICAL: Payment gateway unreachable

@@ -1,0 +1,5 @@
+{"timestamp":"2024-01-15 14:23:01","level":"ERROR","service":"auth-service","message":"Failed login attempt"}
+{"timestamp":"2024-01-15 14:23:05","level":"INFO","service":"auth-service","message":"User logged in successfully"}
+{"timestamp":"2024-01-15 14:23:09","level":"WARN","service":"db-service","message":"Connection pool at 85 percent capacity"}
+{"timestamp":"2024-01-15 14:23:15","level":"ERROR","service":"payment-service","message":"Transaction timeout"}
+{"timestamp":"2024-01-15 14:23:20","level":"INFO","service":"api-gateway","message":"GET products 200 45ms"}

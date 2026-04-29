@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+backend/node_modules/
+dashboard/dist/
+dashboard/node_modules/
+.env
+.env.*
+*.pyc
